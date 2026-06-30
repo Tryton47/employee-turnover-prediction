@@ -80,10 +80,13 @@ employee-turnover-prediction/
 │   ├── hr_rf1.pickle      # Random Forest including satisfaction_level
 │   └── hr_rf2.pickle      # Final Random Forest (excludes satisfaction_level)
 │
-└── images/
-    ├── correlation_heatmap.png
-    ├── feature_importance.png
-    └── confusion_matrix.png
+├── images/
+│   ├── correlation_heatmap.png
+│   ├── feature_importance.png
+│   └── confusion_matrix.png
+│
+└── docs/
+    └── executive_summary.pptx   # 4-slide non-technical summary for stakeholders
 ```
 
 ## Tools Used
